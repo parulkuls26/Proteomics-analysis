@@ -1,4 +1,5 @@
-Phosphoproteomic Analysis of LSD1 Inhibitor Pre-treatment Effects on Trametinib Response
+**Phosphoproteomic Analysis of LSD1 Inhibitor Pre-treatment Effects on Trametinib Response**
+
 Overview
 
 This project investigates how pre-treatment with an LSD1 inhibitor (GSK2879552) modulates the phosphoproteomic response to the MEK inhibitor trametinib. Using quantitative phosphoproteomics and kinase-substrate enrichment analysis (KSEA), we compare cellular responses between LSD1i-primed and control conditions to understand potential drug combination effects.
